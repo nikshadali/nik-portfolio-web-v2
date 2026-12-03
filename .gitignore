@@ -30,3 +30,7 @@ next-env.d.ts
 /assets/
 /projects.md
 .~lock.*
+
+# local agent config & skills
+/.agents/
+/AGENTS.md
