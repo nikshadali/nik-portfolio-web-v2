@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <rect width="960" height="420" fill="#090a0c"/>
+  <rect x="16" y="16" width="928" height="388" stroke="#262932" stroke-width="1"/>
+  <text x="40" y="54" fill="#e89d5a" font-family="monospace" font-size="13" letter-spacing="2">FRAME CLINICAL EHR · DYNAMIC EXAM &amp; SEQUENCED AUTO-SAVE</text>
+
+  <!-- Top Row: Feature Modules -->
+  <rect x="40" y="84" width="280" height="90" fill="#111318" stroke="#2e323d"/>
+  <text x="58" y="114" fill="#f3f0e8" font-family="sans-serif" font-size="14" font-weight="700">Multi-Tenant Admin &amp; Auth</text>
+  <text x="58" y="138" fill="#9ca3af" font-family="monospace" font-size="11">Superuser · Business · Clinic</text>
+  <text x="58" y="158" fill="#9ca3af" font-family="monospace" font-size="11">Redux Toolkit (8 Slices)</text>
+
+  <rect x="340" y="84" width="280" height="90" fill="#111318" stroke="#2e323d"/>
+  <text x="358" y="114" fill="#f3f0e8" font-family="sans-serif" font-size="14" font-weight="700">Patient Intake &amp; Body Map</text>
+  <text x="358" y="138" fill="#9ca3af" font-family="monospace" font-size="11">MeiAnatomy SVG (56 Regions)</text>
+  <text x="358" y="158" fill="#9ca3af" font-family="monospace" font-size="11">Cliniko Lookup + Onboarding</text>
+
+  <rect x="640" y="84" width="280" height="90" fill="#111318" stroke="#2e323d"/>
+  <text x="658" y="114" fill="#f3f0e8" font-family="sans-serif" font-size="14" font-weight="700">Schedule &amp; SOAP Notes</text>
+  <text x="658" y="138" fill="#9ca3af" font-family="monospace" font-size="11">React Big Calendar (DnD)</text>
+  <text x="658" y="158" fill="#9ca3af" font-family="monospace" font-size="11">Subjective · Objective · Plan</text>
+
+  <!-- Pipeline -->
+  <rect x="40" y="216" width="195" height="84" fill="#171a21" stroke="#e89d5a" stroke-opacity="0.5"/>
+  <text x="56" y="246" fill="#f3f0e8" font-family="sans-serif" font-size="13" font-weight="700">DynamicExamFactory</text>
+  <text x="56" y="268" fill="#9ca3af" font-family="monospace" font-size="11">Schema-Driven Tabs</text>
+  <text x="56" y="286" fill="#9ca3af" font-family="monospace" font-size="11">Neuro · Ortho · ROM</text>
+
+  <path d="M235 258 H263" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="261,253 261,263 269,258" fill="#e89d5a"/>
+
+  <rect x="270" y="216" width="205" height="84" fill="#171a21" stroke="#e89d5a" stroke-opacity="0.5"/>
+  <text x="286" y="246" fill="#f3f0e8" font-family="sans-serif" font-size="13" font-weight="700">useAutoSave (800ms)</text>
+  <text x="286" y="268" fill="#9ca3af" font-family="monospace" font-size="11">Lodash Debounce +</text>
+  <text x="286" y="286" fill="#9ca3af" font-family="monospace" font-size="11">In-Memory Tab State</text>
+
+  <path d="M475 258 H503" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="501,253 501,263 509,258" fill="#e89d5a"/>
+
+  <rect x="510" y="216" width="205" height="84" fill="#171a21" stroke="#e89d5a" stroke-opacity="0.5"/>
+  <text x="526" y="246" fill="#f3f0e8" font-family="sans-serif" font-size="13" font-weight="700">SaveController</text>
+  <text x="526" y="268" fill="#9ca3af" font-family="monospace" font-size="11">Monotonic saveSequence</text>
+  <text x="526" y="286" fill="#9ca3af" font-family="monospace" font-size="11">Cancels Stale Saves</text>
+
+  <path d="M715 258 H743" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="741,253 741,263 749,258" fill="#e89d5a"/>
+
+  <rect x="750" y="216" width="170" height="84" fill="#111318" stroke="#2e323d"/>
+  <text x="766" y="246" fill="#f3f0e8" font-family="sans-serif" font-size="13" font-weight="700">Batch API</text>
+  <text x="766" y="268" fill="#e89d5a" font-family="monospace" font-size="11">POST /examination</text>
+  <text x="766" y="286" fill="#e89d5a" font-family="monospace" font-size="11">/results/batch</text>
+
+  <rect x="40" y="330" width="880" height="50" fill="#111318" stroke="#2e323d"/>
+  <text x="60" y="360" fill="#9ca3af" font-family="monospace" font-size="12">Axios Bearer Interceptors (makeReq) · ProtectedRoute Role Guards · Netlify SPA Routing</text>
+</svg>

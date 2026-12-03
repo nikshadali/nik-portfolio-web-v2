@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <rect width="960" height="420" fill="#090a0c"/>
+  <rect x="16" y="16" width="928" height="388" stroke="#262932" stroke-width="1"/>
+  <text x="40" y="54" fill="#e89d5a" font-family="monospace" font-size="13" letter-spacing="2">SUBTV MANAGER · FRONTEND ARCHITECTURE (36 MODULES)</text>
+
+  <!-- Layer 1: Feature Modules -->
+  <rect x="40" y="84" width="880" height="72" fill="#111318" stroke="#2e323d"/>
+  <text x="60" y="112" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">36 Feature Modules &amp; RBAC Views</text>
+  <text x="60" y="136" fill="#9ca3af" font-family="monospace" font-size="12">Venues · Media Players · Campaigns · Playlists · Overlays · Users · Audit Logs · Settings</text>
+
+  <!-- Arrow -->
+  <path d="M480 156 V182" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="475,180 485,180 480,188" fill="#e89d5a"/>
+
+  <!-- Layer 2: Reusable UI & Hooks -->
+  <rect x="40" y="190" width="425" height="92" fill="#111318" stroke="#2e323d"/>
+  <text x="60" y="218" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">Reusable Component System</text>
+  <text x="60" y="242" fill="#9ca3af" font-family="monospace" font-size="12">120–150+ Shared Components, Hooks &amp; Utils</text>
+  <text x="60" y="264" fill="#e89d5a" font-family="monospace" font-size="11">React · TypeScript · Shadcn/UI · Tailwind CSS</text>
+
+  <rect x="495" y="190" width="425" height="92" fill="#111318" stroke="#2e323d"/>
+  <text x="515" y="218" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">Data-Heavy Table Engine</text>
+  <text x="515" y="242" fill="#9ca3af" font-family="monospace" font-size="12">100,000+ Records · Server-Side Pagination</text>
+  <text x="515" y="264" fill="#e89d5a" font-family="monospace" font-size="11">TanStack Table · Debounced Search · Dynamic Sort</text>
+
+  <!-- Arrow -->
+  <path d="M480 282 V308" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="475,306 485,306 480,314" fill="#e89d5a"/>
+
+  <!-- Layer 3: API & Caching -->
+  <rect x="40" y="316" width="880" height="64" fill="#171a21" stroke="#e89d5a" stroke-opacity="0.45"/>
+  <text x="60" y="344" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">Query Caching, Request Deduplication &amp; REST API Layer</text>
+  <text x="60" y="366" fill="#9ca3af" font-family="monospace" font-size="12">Auth &amp; Permission Guards · Role-Scoped Endpoints · Reduced Re-renders &amp; API Volume</text>
+</svg>

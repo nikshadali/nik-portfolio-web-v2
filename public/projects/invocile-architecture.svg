@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <rect width="960" height="420" fill="#090a0c"/>
+  <rect x="16" y="16" width="928" height="388" stroke="#262932" stroke-width="1"/>
+  <text x="40" y="54" fill="#e89d5a" font-family="monospace" font-size="13" letter-spacing="2">INVOCILE · NEXT.JS 15 FULL-STACK INVOICING PIPELINE</text>
+
+  <!-- Step 1 -->
+  <rect x="40" y="92" width="265" height="116" fill="#111318" stroke="#2e323d"/>
+  <text x="58" y="122" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">Admin Portal &amp; Builder</text>
+  <text x="58" y="146" fill="#9ca3af" font-family="monospace" font-size="11">• Multi-Company + ImageKit</text>
+  <text x="58" y="166" fill="#9ca3af" font-family="monospace" font-size="11">• @dnd-kit Line Items</text>
+  <text x="58" y="186" fill="#9ca3af" font-family="monospace" font-size="11">• RHF + Zod + TanStack Query</text>
+
+  <path d="M305 150 H343" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="341,145 341,155 349,150" fill="#e89d5a"/>
+
+  <!-- Step 2 -->
+  <rect x="350" y="92" width="275" height="116" fill="#171a21" stroke="#e89d5a" stroke-opacity="0.5"/>
+  <text x="368" y="122" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">POST /api/invoices</text>
+  <text x="368" y="146" fill="#9ca3af" font-family="monospace" font-size="11">• Server Totals &amp; Public Token</text>
+  <text x="368" y="166" fill="#9ca3af" font-family="monospace" font-size="11">• Auto-Provision Client User</text>
+  <text x="368" y="186" fill="#9ca3af" font-family="monospace" font-size="11">• @react-pdf/renderer Buffer</text>
+
+  <path d="M625 150 H663" stroke="#e89d5a" stroke-width="1.5"/>
+  <polygon points="661,145 661,155 669,150" fill="#e89d5a"/>
+
+  <!-- Step 3 -->
+  <rect x="670" y="92" width="250" height="116" fill="#111318" stroke="#2e323d"/>
+  <text x="688" y="122" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">Client Delivery &amp; Portal</text>
+  <text x="688" y="146" fill="#9ca3af" font-family="monospace" font-size="11">• Resend Email + PDF Attach</text>
+  <text x="688" y="166" fill="#9ca3af" font-family="monospace" font-size="11">• /pay/invoice/[token]</text>
+  <text x="688" y="186" fill="#9ca3af" font-family="monospace" font-size="11">• 15m Magic-Link Auth</text>
+
+  <!-- Bottom Data & Auth -->
+  <rect x="40" y="246" width="425" height="120" fill="#111318" stroke="#2e323d"/>
+  <text x="60" y="276" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">MongoDB &amp; Mongoose Layer</text>
+  <text x="60" y="302" fill="#9ca3af" font-family="monospace" font-size="12">Global Cached Connection (src/lib/db.ts)</text>
+  <text x="60" y="324" fill="#9ca3af" font-family="monospace" font-size="12">Models: User · Company · Clients · Invoice · MagicLinkToken</text>
+  <text x="60" y="346" fill="#e89d5a" font-family="monospace" font-size="11">Soft-Delete Cascades + Vercel Cron Overdue Updater</text>
+
+  <rect x="495" y="246" width="425" height="120" fill="#111318" stroke="#2e323d"/>
+  <text x="515" y="276" fill="#f3f0e8" font-family="sans-serif" font-size="15" font-weight="700">NextAuth.js Edge Middleware</text>
+  <text x="515" y="302" fill="#9ca3af" font-family="monospace" font-size="12">JWT Role Guard: /dashboard/admin vs /dashboard/client</text>
+  <text x="515" y="324" fill="#9ca3af" font-family="monospace" font-size="12">Credentials (bcryptjs) · Google OAuth · Magic Link</text>
+  <text x="515" y="346" fill="#e89d5a" font-family="monospace" font-size="11">3 HTML Invoice Templates + Client PDFViewer</text>
+</svg>
