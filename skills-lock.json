@@ -27,6 +27,13 @@
       "skillPath": "skills/seo-audit/SKILL.md",
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
+    },
+    "website-copywriting": {
+      "commit": "aba0db9a14b9626cc90a2f3213866e7de19a94e8",
+      "computedHash": "ecff00df54a0c7bd9162531c6cc4c237a3ac9d1b6a391b46ef2137b0206494e1",
+      "skillPath": "website-copywriting/SKILL.md",
+      "source": "wvvb/website-coprighting",
+      "sourceType": "github"
     }
   },
   "version": 2
