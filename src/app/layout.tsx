@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { GoogleTagManager } from "@next/third-parties/google";
 import { Syne, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/site";
@@ -77,6 +78,7 @@ export default function RootLayout({
       lang="en"
       className={`${syne.variable} ${jakarta.variable} ${jetbrainsMono.variable}`}
     >
+      <GoogleTagManager gtmId="GTM-N5R4MTDX" />
       <body className="min-h-screen bg-[var(--color-bg)] text-[var(--color-ink)] antialiased">
         <a
           href="#main-content"

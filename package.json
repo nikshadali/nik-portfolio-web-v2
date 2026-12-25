@@ -10,6 +10,7 @@
     "test": "node --test tests/portfolio.test.mjs"
   },
   "dependencies": {
+    "@next/third-parties": "^16.5.3",
     "clsx": "^2.1.1",
     "gsap": "^3.13.0",
     "lucide-react": "^0.511.0",
